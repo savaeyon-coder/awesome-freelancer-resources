@@ -197,6 +197,7 @@ Every external link in this list was checked with `curl` on 30 December 2026 and
 - [Buffer](https://buffer.com/) - Social media scheduling with a free plan.
 - [LinkedIn](https://www.linkedin.com/) - Professional network.
 - [Copyscape](https://www.copyscape.com/) - Check for duplicate content.
+- [Leadsets](https://www.leadsets.ai/) - Find B2B prospects and enrich contact and company data, with a free plan.
 
 ## Automation
 
