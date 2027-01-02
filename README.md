@@ -49,6 +49,7 @@ Every external link in this list was checked with `curl` on 30 December 2026 and
 - [SolidInvoice (source code)](https://github.com/solidinvoice/solidinvoice) - Open-source invoicing application.
 - [Invoice Generator](https://invoice-generator.com/) - Create and download a simple invoice in the browser.
 - [Zoho Invoice](https://www.zoho.com/invoice/) - Invoicing software for small businesses.
+- [Late Payment Fee Calculator](https://miracletools.studio/free/late-fee-calculator/) - Free browser calculator for overdue invoices: days late, late fee, new total and a copy-ready reminder email; no signup, MIT-licensed source at https://github.com/VOLTASerena/late-payment-fee-calculator (maker).
 
 ## Time tracking
 
